@@ -1,0 +1,1 @@
+![](https://lh4.googleusercontent.com/PbOSkReSMzlipTBT_dvTUOoAWpcdQRHu45x7SRPAPXHpJ9N-Em18vQFDyv_omrC5jZobDSQN1Jv89BcmTAW3WIKcaai8aP_8FOYV5QXy_MNGDTHLjA=w472)Welcome to the insurancehelpdesk wiki!
